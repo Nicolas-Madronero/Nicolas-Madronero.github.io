@@ -33,7 +33,7 @@
                     <legend>Anything Form</legend>
                     <Label for="user_email">Email: </Label>
                     <input type="email" id="user_email" name="user_email" />
-                    <span class="error">* <?php echo $emailErr;?></span>
+                    <span >* <?php echo $emailErr;?></span>
                     <br>
                         
                     <br>
@@ -43,6 +43,6 @@
             
         </section>
         <button type="submit" onclick = "showEmail()">Submit</button>
-        <p id = "retrieved_email"> </p>
+        <p><?php echo $email; ?></p>
     </body>
 </html>

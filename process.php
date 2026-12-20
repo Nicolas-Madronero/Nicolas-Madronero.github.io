@@ -5,7 +5,7 @@
         if (empty($_POST["user_email"])) {
             $emailErr = "Email is required";
         } else {
-            $email = test_input($_POST["user_email"]);
+            $email = $_POST["user_email"];
         }
     }
 
